@@ -16,6 +16,6 @@ and automation projects. Learning in public, with evidence; next on the radar: q
 
 | Project | What it is |
 |---|---|
-| [claude-to-agy](https://github.com/fpheise/claude-to-agy) | MCP bridge that lets Claude Code delegate heavy tasks to another agent CLI, saving context and tokens |
+| [claude-to-agy](https://github.com/fpheise/claude-to-agy) | Fork of an MCP bridge that lets Claude Code delegate heavy tasks to another agent CLI; I added cross-platform support (POSIX runner, Windows PTY), a working-directory guard and CI |
 
 📍 Perth, Western Australia · [LinkedIn](https://www.linkedin.com/in/felipeheise)
